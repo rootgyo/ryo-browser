@@ -1,0 +1,11 @@
+/target/
+/dist/
+/.vs/
+/browser_state.json
+*.pdb
+*.ilk
+*.obj
+*.res
+Thumbs.db
+desktop.ini
+.DS_Store
